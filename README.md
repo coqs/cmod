@@ -19,7 +19,7 @@ you can try it on https://cmod-5ok0.onrender.com for testing
 1. clone the repo  
 
 ```bash
-git clone <your repo url>
+git clone https://github.com/coqs/cmod.git
 cd <your project folder>
 ```
 
